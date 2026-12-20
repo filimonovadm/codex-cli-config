@@ -1,0 +1,2 @@
+# Changelog
+- Added NOTES.md
